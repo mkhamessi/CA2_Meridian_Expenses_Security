@@ -1,0 +1,22 @@
+
+# Installed dependencies
+node_modules/
+
+# Local database
+expenses.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Log files
+*.log
+npm-debug.log*
+
+# Operating system files
+.DS_Store
+Thumbs.db
