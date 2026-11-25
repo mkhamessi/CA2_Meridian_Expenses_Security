@@ -4,12 +4,20 @@
   "private": true,
   "description": "INTENTIONALLY VULNERABLE teaching artefact — CCT PGDip Cybersecurity, Secure Programming and Scripting CA1. Do not deploy.",
   "main": "server.js",
-  "scripts": { "seed": "node seed.js", "start": "node server.js" },
+  "scripts": {
+    "seed": "node seed.js",
+    "start": "node server.js"
+  },
   "dependencies": {
     "better-sqlite3": "^11.3.0",
     "cookie-parser": "^1.4.6",
     "ejs": "^3.1.10",
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2"
+  },
+  "devDependencies": {
+    "eslint": "^9.39.5",
+    "eslint-plugin-security": "^4.2.1",
+    "supertest": "^7.3.2"
   }
 }
