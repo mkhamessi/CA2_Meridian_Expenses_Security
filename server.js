@@ -128,7 +128,7 @@ app.get('/receipt', (req, res) => {
     return res.status(400).send('Invalid receipt filename');
   }
 
-// False positive: strict filename validation. Owner: developer. Review: 04/12/2026.
+// False positive: filename is validated before use.
 // nosemgrep: javascript.express.security.audit.express-path-join-resolve-traversal.express-path-join-resolve-traversal
 const receiptPath = path.join(__dirname, 'receipts', filename);
   res.sendFile(receiptPath, (err) => {
