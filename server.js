@@ -104,11 +104,6 @@ app.get('/claim/:id', (req, res) => {
 
   if (!row) return res.status(404).send('Not found');
 
-  // Check claim ownership (admins can view all claims)
-  if (u.role !== 'admin' && row.user_id !== u.uid) {
-    return res.status(403).send('Forbidden');
-  }
-
   res.render('claim', { c: row });
 });
 app.post('/claim/new', (req, res) => {
